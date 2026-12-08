@@ -1,0 +1,52 @@
+{
+  "name": "OSFileSafe-System",
+  "archive": {
+    "fileName": "OSFileSafe-System-main (1).zip",
+    "rootDirectory": "OSFileSafe-System-main/",
+    "mimeType": "application/zip",
+    "compressedSizeBytes": 5590,
+    "uncompressedSizeBytes": 12401,
+    "entryCount": 7
+  },
+  "components": {
+    "entryPoint": "OSFileSafe-System-main/app.py",
+    "backend": "OSFileSafe-System-main/backend.py",
+    "clientGui": "OSFileSafe-System-main/client_gui.html",
+    "stylesheet": "OSFileSafe-System-main/style.css",
+    "userStore": "OSFileSafe-System-main/users.json",
+    "documentation": "OSFileSafe-System-main/README.md"
+  },
+  "files": [
+    {
+      "path": "OSFileSafe-System-main/README.md",
+      "type": "documentation",
+      "sizeBytes": 1826
+    },
+    {
+      "path": "OSFileSafe-System-main/app.py",
+      "type": "application_entry",
+      "sizeBytes": 820
+    },
+    {
+      "path": "OSFileSafe-System-main/backend.py",
+      "type": "backend_logic",
+      "sizeBytes": 4075
+    },
+    {
+      "path": "OSFileSafe-System-main/client_gui.html",
+      "type": "frontend_ui",
+      "sizeBytes": 4872
+    },
+    {
+      "path": "OSFileSafe-System-main/style.css",
+      "type": "stylesheet",
+      "sizeBytes": 688
+    },
+    {
+      "path": "OSFileSafe-System-main/users.json",
+      "type": "user_data",
+      "sizeBytes": 120
+    }
+  ],
+  "description": "File safety system repository with a Python entry point and backend logic, a browser-based client GUI with CSS styling, user data storage, and documentation."
+}
